@@ -1,0 +1,6 @@
+{
+  "name": "تقارير السداد",
+  "description": "تطبيق تقارير فروق ريت السداد لاستيراد ملفات PDF و Excel وتعديلها وتصديرها باللغة العربية مع دعم السحب والإفلات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

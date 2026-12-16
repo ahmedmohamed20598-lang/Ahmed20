@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">تقارير السداد</string>
+    <string name="tab_overview">الملخص</string>
+    <string name="tab_tables">الجداول</string>
+    <string name="tab_import">استيراد</string>
+    <string name="drop_zone_title">اسحب وأفلت ملف PDF أو Excel هنا</string>
+    <string name="drop_zone_subtitle">أو اضغط لاختيار ملف (.pdf, .xlsx, .csv)</string>
+    <string name="drop_zone_active">أفلت الملف الآن لاستيراد البيانات</string>
+    <string name="btn_choose_file">اختيار ملف</string>
+    <string name="btn_load_sample">تحميل نموذج نوفمبر 2026</string>
+    <string name="btn_new_blank">تقرير فارغ جديد</string>
+    <string name="btn_export_pdf">تصدير PDF</string>
+    <string name="btn_export_excel">تصدير Excel</string>
+    <string name="btn_share_pdf">مشاركة PDF</string>
+    <string name="btn_share_excel">مشاركة Excel</string>
+    <string name="btn_edit_header">تعديل العنوان</string>
+    <string name="btn_add_row">إضافة بند</string>
+    <string name="btn_save">حفظ التعديلات</string>
+    <string name="btn_cancel">إلغاء</string>
+    <string name="btn_delete">حذف البند</string>
+    <string name="kpi_net_title">صافي فرق ريت السداد المحلي</string>
+    <string name="waterfall_title">كيف تكوّن الصافي</string>
+    <string name="waterfall_subtitle">الأعمدة الحمراء خسائر والخضراء أرباح فروق عملة</string>
+    <string name="details_title">جداول التفصيل الكاملة</string>
+    <string name="col_vessel">المركب</string>
+    <string name="col_bl">البوليصة</string>
+    <string name="col_qty">الكمية</string>
+    <string name="col_value_usd">القيمة $</string>
+    <string name="col_rate">الريت</string>
+    <string name="col_diff">الفرق</string>
+    <string name="row_total">الإجمالي</string>
+</resources>
